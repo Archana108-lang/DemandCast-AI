@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+*.ckpt
+*.pth
+*.pt
+lightning_logs/
+data/history.csv
+.streamlit/secrets.toml
+.vscode/

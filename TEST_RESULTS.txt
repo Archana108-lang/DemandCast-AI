@@ -1,0 +1,12 @@
+test_catalog (test_core.Core.test_catalog) ... ok
+test_database (test_core.Core.test_database) ... ok
+test_drift (test_core.Core.test_drift) ... ok
+test_forecast (test_core.Core.test_forecast) ... ok
+test_wmape (test_core.Core.test_wmape) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK
+FastAPI smoke checks: /, /health, /catalog, forecast SKU0519 DC49, /history, /drift, /benchmark HTTP 200; confirmed bulk deletion and invalid SKU validation passed.
+Python compileall passed. Advanced dependencies not installed; no TFT training, ARIMA/ETS, SHAP, Streamlit, or Docker execution.

@@ -1,0 +1,59 @@
+{
+  "7": {
+    "moving_average": {
+      "wmape": 0.1951771809947561,
+      "seconds": 0.007
+    },
+    "arima": {
+      "unavailable": "No module named 'statsmodels'"
+    },
+    "ets": {
+      "unavailable": "No module named 'statsmodels'"
+    },
+    "seasonal": {
+      "wmape": 0.24694104560622915,
+      "seconds": 0.005
+    },
+    "tft": {
+      "unavailable": "No module named 'pytorch_forecasting'"
+    }
+  },
+  "14": {
+    "moving_average": {
+      "wmape": 0.2164540816326531,
+      "seconds": 0.005
+    },
+    "arima": {
+      "unavailable": "No module named 'statsmodels'"
+    },
+    "ets": {
+      "unavailable": "No module named 'statsmodels'"
+    },
+    "seasonal": {
+      "wmape": 0.2833333333333333,
+      "seconds": 0.005
+    },
+    "tft": {
+      "unavailable": "No module named 'pytorch_forecasting'"
+    }
+  },
+  "30": {
+    "moving_average": {
+      "wmape": 0.20835819708000158,
+      "seconds": 0.005
+    },
+    "arima": {
+      "unavailable": "No module named 'statsmodels'"
+    },
+    "ets": {
+      "unavailable": "No module named 'statsmodels'"
+    },
+    "seasonal": {
+      "wmape": 0.3069340016708437,
+      "seconds": 0.005
+    },
+    "tft": {
+      "unavailable": "No module named 'pytorch_forecasting'"
+    }
+  }
+}

@@ -1,0 +1,521 @@
+sku,name,category,brand
+SKU0000,Aster Milk 100g/ml,Dairy,Aster
+SKU0001,Cedar Rice 100g/ml,Grocery,Cedar
+SKU0002,Lotus Tea 100g/ml,Beverages,Lotus
+SKU0003,Nova Shampoo 100g/ml,Personal care,Nova
+SKU0004,Meadow Detergent 100g/ml,Household,Meadow
+SKU0005,Aster Biscuits 100g/ml,Snacks,Aster
+SKU0006,Cedar Yogurt 100g/ml,Dairy,Cedar
+SKU0007,Lotus Flour 100g/ml,Grocery,Lotus
+SKU0008,Nova Coffee 100g/ml,Beverages,Nova
+SKU0009,Meadow Soap 100g/ml,Personal care,Meadow
+SKU0010,Aster Cleaner 100g/ml,Household,Aster
+SKU0011,Cedar Chips 100g/ml,Snacks,Cedar
+SKU0012,Lotus Cheese 100g/ml,Dairy,Lotus
+SKU0013,Nova Lentils 100g/ml,Grocery,Nova
+SKU0014,Meadow Juice 100g/ml,Beverages,Meadow
+SKU0015,Aster Toothpaste 100g/ml,Personal care,Aster
+SKU0016,Cedar Tissues 100g/ml,Household,Cedar
+SKU0017,Lotus Nuts 100g/ml,Snacks,Lotus
+SKU0018,Nova Butter 100g/ml,Dairy,Nova
+SKU0019,Meadow Oil 100g/ml,Grocery,Meadow
+SKU0020,Aster Water 100g/ml,Beverages,Aster
+SKU0021,Cedar Lotion 100g/ml,Personal care,Cedar
+SKU0022,Lotus Dishwash 100g/ml,Household,Lotus
+SKU0023,Nova Crackers 100g/ml,Snacks,Nova
+SKU0024,Meadow Milk 200g/ml,Dairy,Meadow
+SKU0025,Aster Rice 200g/ml,Grocery,Aster
+SKU0026,Cedar Tea 200g/ml,Beverages,Cedar
+SKU0027,Lotus Shampoo 200g/ml,Personal care,Lotus
+SKU0028,Nova Detergent 200g/ml,Household,Nova
+SKU0029,Meadow Biscuits 200g/ml,Snacks,Meadow
+SKU0030,Aster Yogurt 200g/ml,Dairy,Aster
+SKU0031,Cedar Flour 200g/ml,Grocery,Cedar
+SKU0032,Lotus Coffee 200g/ml,Beverages,Lotus
+SKU0033,Nova Soap 200g/ml,Personal care,Nova
+SKU0034,Meadow Cleaner 200g/ml,Household,Meadow
+SKU0035,Aster Chips 200g/ml,Snacks,Aster
+SKU0036,Cedar Cheese 200g/ml,Dairy,Cedar
+SKU0037,Lotus Lentils 200g/ml,Grocery,Lotus
+SKU0038,Nova Juice 200g/ml,Beverages,Nova
+SKU0039,Meadow Toothpaste 200g/ml,Personal care,Meadow
+SKU0040,Aster Tissues 200g/ml,Household,Aster
+SKU0041,Cedar Nuts 200g/ml,Snacks,Cedar
+SKU0042,Lotus Butter 200g/ml,Dairy,Lotus
+SKU0043,Nova Oil 200g/ml,Grocery,Nova
+SKU0044,Meadow Water 200g/ml,Beverages,Meadow
+SKU0045,Aster Lotion 200g/ml,Personal care,Aster
+SKU0046,Cedar Dishwash 200g/ml,Household,Cedar
+SKU0047,Lotus Crackers 200g/ml,Snacks,Lotus
+SKU0048,Nova Milk 300g/ml,Dairy,Nova
+SKU0049,Meadow Rice 300g/ml,Grocery,Meadow
+SKU0050,Aster Tea 300g/ml,Beverages,Aster
+SKU0051,Cedar Shampoo 300g/ml,Personal care,Cedar
+SKU0052,Lotus Detergent 300g/ml,Household,Lotus
+SKU0053,Nova Biscuits 300g/ml,Snacks,Nova
+SKU0054,Meadow Yogurt 300g/ml,Dairy,Meadow
+SKU0055,Aster Flour 300g/ml,Grocery,Aster
+SKU0056,Cedar Coffee 300g/ml,Beverages,Cedar
+SKU0057,Lotus Soap 300g/ml,Personal care,Lotus
+SKU0058,Nova Cleaner 300g/ml,Household,Nova
+SKU0059,Meadow Chips 300g/ml,Snacks,Meadow
+SKU0060,Aster Cheese 300g/ml,Dairy,Aster
+SKU0061,Cedar Lentils 300g/ml,Grocery,Cedar
+SKU0062,Lotus Juice 300g/ml,Beverages,Lotus
+SKU0063,Nova Toothpaste 300g/ml,Personal care,Nova
+SKU0064,Meadow Tissues 300g/ml,Household,Meadow
+SKU0065,Aster Nuts 300g/ml,Snacks,Aster
+SKU0066,Cedar Butter 300g/ml,Dairy,Cedar
+SKU0067,Lotus Oil 300g/ml,Grocery,Lotus
+SKU0068,Nova Water 300g/ml,Beverages,Nova
+SKU0069,Meadow Lotion 300g/ml,Personal care,Meadow
+SKU0070,Aster Dishwash 300g/ml,Household,Aster
+SKU0071,Cedar Crackers 300g/ml,Snacks,Cedar
+SKU0072,Lotus Milk 400g/ml,Dairy,Lotus
+SKU0073,Nova Rice 400g/ml,Grocery,Nova
+SKU0074,Meadow Tea 400g/ml,Beverages,Meadow
+SKU0075,Aster Shampoo 400g/ml,Personal care,Aster
+SKU0076,Cedar Detergent 400g/ml,Household,Cedar
+SKU0077,Lotus Biscuits 400g/ml,Snacks,Lotus
+SKU0078,Nova Yogurt 400g/ml,Dairy,Nova
+SKU0079,Meadow Flour 400g/ml,Grocery,Meadow
+SKU0080,Aster Coffee 400g/ml,Beverages,Aster
+SKU0081,Cedar Soap 400g/ml,Personal care,Cedar
+SKU0082,Lotus Cleaner 400g/ml,Household,Lotus
+SKU0083,Nova Chips 400g/ml,Snacks,Nova
+SKU0084,Meadow Cheese 400g/ml,Dairy,Meadow
+SKU0085,Aster Lentils 400g/ml,Grocery,Aster
+SKU0086,Cedar Juice 400g/ml,Beverages,Cedar
+SKU0087,Lotus Toothpaste 400g/ml,Personal care,Lotus
+SKU0088,Nova Tissues 400g/ml,Household,Nova
+SKU0089,Meadow Nuts 400g/ml,Snacks,Meadow
+SKU0090,Aster Butter 400g/ml,Dairy,Aster
+SKU0091,Cedar Oil 400g/ml,Grocery,Cedar
+SKU0092,Lotus Water 400g/ml,Beverages,Lotus
+SKU0093,Nova Lotion 400g/ml,Personal care,Nova
+SKU0094,Meadow Dishwash 400g/ml,Household,Meadow
+SKU0095,Aster Crackers 400g/ml,Snacks,Aster
+SKU0096,Cedar Milk 500g/ml,Dairy,Cedar
+SKU0097,Lotus Rice 500g/ml,Grocery,Lotus
+SKU0098,Nova Tea 500g/ml,Beverages,Nova
+SKU0099,Meadow Shampoo 500g/ml,Personal care,Meadow
+SKU0100,Aster Detergent 500g/ml,Household,Aster
+SKU0101,Cedar Biscuits 500g/ml,Snacks,Cedar
+SKU0102,Lotus Yogurt 500g/ml,Dairy,Lotus
+SKU0103,Nova Flour 500g/ml,Grocery,Nova
+SKU0104,Meadow Coffee 500g/ml,Beverages,Meadow
+SKU0105,Aster Soap 500g/ml,Personal care,Aster
+SKU0106,Cedar Cleaner 500g/ml,Household,Cedar
+SKU0107,Lotus Chips 500g/ml,Snacks,Lotus
+SKU0108,Nova Cheese 500g/ml,Dairy,Nova
+SKU0109,Meadow Lentils 500g/ml,Grocery,Meadow
+SKU0110,Aster Juice 500g/ml,Beverages,Aster
+SKU0111,Cedar Toothpaste 500g/ml,Personal care,Cedar
+SKU0112,Lotus Tissues 500g/ml,Household,Lotus
+SKU0113,Nova Nuts 500g/ml,Snacks,Nova
+SKU0114,Meadow Butter 500g/ml,Dairy,Meadow
+SKU0115,Aster Oil 500g/ml,Grocery,Aster
+SKU0116,Cedar Water 500g/ml,Beverages,Cedar
+SKU0117,Lotus Lotion 500g/ml,Personal care,Lotus
+SKU0118,Nova Dishwash 500g/ml,Household,Nova
+SKU0119,Meadow Crackers 500g/ml,Snacks,Meadow
+SKU0120,Aster Milk 600g/ml,Dairy,Aster
+SKU0121,Cedar Rice 600g/ml,Grocery,Cedar
+SKU0122,Lotus Tea 600g/ml,Beverages,Lotus
+SKU0123,Nova Shampoo 600g/ml,Personal care,Nova
+SKU0124,Meadow Detergent 600g/ml,Household,Meadow
+SKU0125,Aster Biscuits 600g/ml,Snacks,Aster
+SKU0126,Cedar Yogurt 600g/ml,Dairy,Cedar
+SKU0127,Lotus Flour 600g/ml,Grocery,Lotus
+SKU0128,Nova Coffee 600g/ml,Beverages,Nova
+SKU0129,Meadow Soap 600g/ml,Personal care,Meadow
+SKU0130,Aster Cleaner 600g/ml,Household,Aster
+SKU0131,Cedar Chips 600g/ml,Snacks,Cedar
+SKU0132,Lotus Cheese 600g/ml,Dairy,Lotus
+SKU0133,Nova Lentils 600g/ml,Grocery,Nova
+SKU0134,Meadow Juice 600g/ml,Beverages,Meadow
+SKU0135,Aster Toothpaste 600g/ml,Personal care,Aster
+SKU0136,Cedar Tissues 600g/ml,Household,Cedar
+SKU0137,Lotus Nuts 600g/ml,Snacks,Lotus
+SKU0138,Nova Butter 600g/ml,Dairy,Nova
+SKU0139,Meadow Oil 600g/ml,Grocery,Meadow
+SKU0140,Aster Water 600g/ml,Beverages,Aster
+SKU0141,Cedar Lotion 600g/ml,Personal care,Cedar
+SKU0142,Lotus Dishwash 600g/ml,Household,Lotus
+SKU0143,Nova Crackers 600g/ml,Snacks,Nova
+SKU0144,Meadow Milk 700g/ml,Dairy,Meadow
+SKU0145,Aster Rice 700g/ml,Grocery,Aster
+SKU0146,Cedar Tea 700g/ml,Beverages,Cedar
+SKU0147,Lotus Shampoo 700g/ml,Personal care,Lotus
+SKU0148,Nova Detergent 700g/ml,Household,Nova
+SKU0149,Meadow Biscuits 700g/ml,Snacks,Meadow
+SKU0150,Aster Yogurt 700g/ml,Dairy,Aster
+SKU0151,Cedar Flour 700g/ml,Grocery,Cedar
+SKU0152,Lotus Coffee 700g/ml,Beverages,Lotus
+SKU0153,Nova Soap 700g/ml,Personal care,Nova
+SKU0154,Meadow Cleaner 700g/ml,Household,Meadow
+SKU0155,Aster Chips 700g/ml,Snacks,Aster
+SKU0156,Cedar Cheese 700g/ml,Dairy,Cedar
+SKU0157,Lotus Lentils 700g/ml,Grocery,Lotus
+SKU0158,Nova Juice 700g/ml,Beverages,Nova
+SKU0159,Meadow Toothpaste 700g/ml,Personal care,Meadow
+SKU0160,Aster Tissues 700g/ml,Household,Aster
+SKU0161,Cedar Nuts 700g/ml,Snacks,Cedar
+SKU0162,Lotus Butter 700g/ml,Dairy,Lotus
+SKU0163,Nova Oil 700g/ml,Grocery,Nova
+SKU0164,Meadow Water 700g/ml,Beverages,Meadow
+SKU0165,Aster Lotion 700g/ml,Personal care,Aster
+SKU0166,Cedar Dishwash 700g/ml,Household,Cedar
+SKU0167,Lotus Crackers 700g/ml,Snacks,Lotus
+SKU0168,Nova Milk 800g/ml,Dairy,Nova
+SKU0169,Meadow Rice 800g/ml,Grocery,Meadow
+SKU0170,Aster Tea 800g/ml,Beverages,Aster
+SKU0171,Cedar Shampoo 800g/ml,Personal care,Cedar
+SKU0172,Lotus Detergent 800g/ml,Household,Lotus
+SKU0173,Nova Biscuits 800g/ml,Snacks,Nova
+SKU0174,Meadow Yogurt 800g/ml,Dairy,Meadow
+SKU0175,Aster Flour 800g/ml,Grocery,Aster
+SKU0176,Cedar Coffee 800g/ml,Beverages,Cedar
+SKU0177,Lotus Soap 800g/ml,Personal care,Lotus
+SKU0178,Nova Cleaner 800g/ml,Household,Nova
+SKU0179,Meadow Chips 800g/ml,Snacks,Meadow
+SKU0180,Aster Cheese 800g/ml,Dairy,Aster
+SKU0181,Cedar Lentils 800g/ml,Grocery,Cedar
+SKU0182,Lotus Juice 800g/ml,Beverages,Lotus
+SKU0183,Nova Toothpaste 800g/ml,Personal care,Nova
+SKU0184,Meadow Tissues 800g/ml,Household,Meadow
+SKU0185,Aster Nuts 800g/ml,Snacks,Aster
+SKU0186,Cedar Butter 800g/ml,Dairy,Cedar
+SKU0187,Lotus Oil 800g/ml,Grocery,Lotus
+SKU0188,Nova Water 800g/ml,Beverages,Nova
+SKU0189,Meadow Lotion 800g/ml,Personal care,Meadow
+SKU0190,Aster Dishwash 800g/ml,Household,Aster
+SKU0191,Cedar Crackers 800g/ml,Snacks,Cedar
+SKU0192,Lotus Milk 900g/ml,Dairy,Lotus
+SKU0193,Nova Rice 900g/ml,Grocery,Nova
+SKU0194,Meadow Tea 900g/ml,Beverages,Meadow
+SKU0195,Aster Shampoo 900g/ml,Personal care,Aster
+SKU0196,Cedar Detergent 900g/ml,Household,Cedar
+SKU0197,Lotus Biscuits 900g/ml,Snacks,Lotus
+SKU0198,Nova Yogurt 900g/ml,Dairy,Nova
+SKU0199,Meadow Flour 900g/ml,Grocery,Meadow
+SKU0200,Aster Coffee 900g/ml,Beverages,Aster
+SKU0201,Cedar Soap 900g/ml,Personal care,Cedar
+SKU0202,Lotus Cleaner 900g/ml,Household,Lotus
+SKU0203,Nova Chips 900g/ml,Snacks,Nova
+SKU0204,Meadow Cheese 900g/ml,Dairy,Meadow
+SKU0205,Aster Lentils 900g/ml,Grocery,Aster
+SKU0206,Cedar Juice 900g/ml,Beverages,Cedar
+SKU0207,Lotus Toothpaste 900g/ml,Personal care,Lotus
+SKU0208,Nova Tissues 900g/ml,Household,Nova
+SKU0209,Meadow Nuts 900g/ml,Snacks,Meadow
+SKU0210,Aster Butter 900g/ml,Dairy,Aster
+SKU0211,Cedar Oil 900g/ml,Grocery,Cedar
+SKU0212,Lotus Water 900g/ml,Beverages,Lotus
+SKU0213,Nova Lotion 900g/ml,Personal care,Nova
+SKU0214,Meadow Dishwash 900g/ml,Household,Meadow
+SKU0215,Aster Crackers 900g/ml,Snacks,Aster
+SKU0216,Cedar Milk 1000g/ml,Dairy,Cedar
+SKU0217,Lotus Rice 1000g/ml,Grocery,Lotus
+SKU0218,Nova Tea 1000g/ml,Beverages,Nova
+SKU0219,Meadow Shampoo 1000g/ml,Personal care,Meadow
+SKU0220,Aster Detergent 1000g/ml,Household,Aster
+SKU0221,Cedar Biscuits 1000g/ml,Snacks,Cedar
+SKU0222,Lotus Yogurt 1000g/ml,Dairy,Lotus
+SKU0223,Nova Flour 1000g/ml,Grocery,Nova
+SKU0224,Meadow Coffee 1000g/ml,Beverages,Meadow
+SKU0225,Aster Soap 1000g/ml,Personal care,Aster
+SKU0226,Cedar Cleaner 1000g/ml,Household,Cedar
+SKU0227,Lotus Chips 1000g/ml,Snacks,Lotus
+SKU0228,Nova Cheese 1000g/ml,Dairy,Nova
+SKU0229,Meadow Lentils 1000g/ml,Grocery,Meadow
+SKU0230,Aster Juice 1000g/ml,Beverages,Aster
+SKU0231,Cedar Toothpaste 1000g/ml,Personal care,Cedar
+SKU0232,Lotus Tissues 1000g/ml,Household,Lotus
+SKU0233,Nova Nuts 1000g/ml,Snacks,Nova
+SKU0234,Meadow Butter 1000g/ml,Dairy,Meadow
+SKU0235,Aster Oil 1000g/ml,Grocery,Aster
+SKU0236,Cedar Water 1000g/ml,Beverages,Cedar
+SKU0237,Lotus Lotion 1000g/ml,Personal care,Lotus
+SKU0238,Nova Dishwash 1000g/ml,Household,Nova
+SKU0239,Meadow Crackers 1000g/ml,Snacks,Meadow
+SKU0240,Aster Milk 1100g/ml,Dairy,Aster
+SKU0241,Cedar Rice 1100g/ml,Grocery,Cedar
+SKU0242,Lotus Tea 1100g/ml,Beverages,Lotus
+SKU0243,Nova Shampoo 1100g/ml,Personal care,Nova
+SKU0244,Meadow Detergent 1100g/ml,Household,Meadow
+SKU0245,Aster Biscuits 1100g/ml,Snacks,Aster
+SKU0246,Cedar Yogurt 1100g/ml,Dairy,Cedar
+SKU0247,Lotus Flour 1100g/ml,Grocery,Lotus
+SKU0248,Nova Coffee 1100g/ml,Beverages,Nova
+SKU0249,Meadow Soap 1100g/ml,Personal care,Meadow
+SKU0250,Aster Cleaner 1100g/ml,Household,Aster
+SKU0251,Cedar Chips 1100g/ml,Snacks,Cedar
+SKU0252,Lotus Cheese 1100g/ml,Dairy,Lotus
+SKU0253,Nova Lentils 1100g/ml,Grocery,Nova
+SKU0254,Meadow Juice 1100g/ml,Beverages,Meadow
+SKU0255,Aster Toothpaste 1100g/ml,Personal care,Aster
+SKU0256,Cedar Tissues 1100g/ml,Household,Cedar
+SKU0257,Lotus Nuts 1100g/ml,Snacks,Lotus
+SKU0258,Nova Butter 1100g/ml,Dairy,Nova
+SKU0259,Meadow Oil 1100g/ml,Grocery,Meadow
+SKU0260,Aster Water 1100g/ml,Beverages,Aster
+SKU0261,Cedar Lotion 1100g/ml,Personal care,Cedar
+SKU0262,Lotus Dishwash 1100g/ml,Household,Lotus
+SKU0263,Nova Crackers 1100g/ml,Snacks,Nova
+SKU0264,Meadow Milk 1200g/ml,Dairy,Meadow
+SKU0265,Aster Rice 1200g/ml,Grocery,Aster
+SKU0266,Cedar Tea 1200g/ml,Beverages,Cedar
+SKU0267,Lotus Shampoo 1200g/ml,Personal care,Lotus
+SKU0268,Nova Detergent 1200g/ml,Household,Nova
+SKU0269,Meadow Biscuits 1200g/ml,Snacks,Meadow
+SKU0270,Aster Yogurt 1200g/ml,Dairy,Aster
+SKU0271,Cedar Flour 1200g/ml,Grocery,Cedar
+SKU0272,Lotus Coffee 1200g/ml,Beverages,Lotus
+SKU0273,Nova Soap 1200g/ml,Personal care,Nova
+SKU0274,Meadow Cleaner 1200g/ml,Household,Meadow
+SKU0275,Aster Chips 1200g/ml,Snacks,Aster
+SKU0276,Cedar Cheese 1200g/ml,Dairy,Cedar
+SKU0277,Lotus Lentils 1200g/ml,Grocery,Lotus
+SKU0278,Nova Juice 1200g/ml,Beverages,Nova
+SKU0279,Meadow Toothpaste 1200g/ml,Personal care,Meadow
+SKU0280,Aster Tissues 1200g/ml,Household,Aster
+SKU0281,Cedar Nuts 1200g/ml,Snacks,Cedar
+SKU0282,Lotus Butter 1200g/ml,Dairy,Lotus
+SKU0283,Nova Oil 1200g/ml,Grocery,Nova
+SKU0284,Meadow Water 1200g/ml,Beverages,Meadow
+SKU0285,Aster Lotion 1200g/ml,Personal care,Aster
+SKU0286,Cedar Dishwash 1200g/ml,Household,Cedar
+SKU0287,Lotus Crackers 1200g/ml,Snacks,Lotus
+SKU0288,Nova Milk 1300g/ml,Dairy,Nova
+SKU0289,Meadow Rice 1300g/ml,Grocery,Meadow
+SKU0290,Aster Tea 1300g/ml,Beverages,Aster
+SKU0291,Cedar Shampoo 1300g/ml,Personal care,Cedar
+SKU0292,Lotus Detergent 1300g/ml,Household,Lotus
+SKU0293,Nova Biscuits 1300g/ml,Snacks,Nova
+SKU0294,Meadow Yogurt 1300g/ml,Dairy,Meadow
+SKU0295,Aster Flour 1300g/ml,Grocery,Aster
+SKU0296,Cedar Coffee 1300g/ml,Beverages,Cedar
+SKU0297,Lotus Soap 1300g/ml,Personal care,Lotus
+SKU0298,Nova Cleaner 1300g/ml,Household,Nova
+SKU0299,Meadow Chips 1300g/ml,Snacks,Meadow
+SKU0300,Aster Cheese 1300g/ml,Dairy,Aster
+SKU0301,Cedar Lentils 1300g/ml,Grocery,Cedar
+SKU0302,Lotus Juice 1300g/ml,Beverages,Lotus
+SKU0303,Nova Toothpaste 1300g/ml,Personal care,Nova
+SKU0304,Meadow Tissues 1300g/ml,Household,Meadow
+SKU0305,Aster Nuts 1300g/ml,Snacks,Aster
+SKU0306,Cedar Butter 1300g/ml,Dairy,Cedar
+SKU0307,Lotus Oil 1300g/ml,Grocery,Lotus
+SKU0308,Nova Water 1300g/ml,Beverages,Nova
+SKU0309,Meadow Lotion 1300g/ml,Personal care,Meadow
+SKU0310,Aster Dishwash 1300g/ml,Household,Aster
+SKU0311,Cedar Crackers 1300g/ml,Snacks,Cedar
+SKU0312,Lotus Milk 1400g/ml,Dairy,Lotus
+SKU0313,Nova Rice 1400g/ml,Grocery,Nova
+SKU0314,Meadow Tea 1400g/ml,Beverages,Meadow
+SKU0315,Aster Shampoo 1400g/ml,Personal care,Aster
+SKU0316,Cedar Detergent 1400g/ml,Household,Cedar
+SKU0317,Lotus Biscuits 1400g/ml,Snacks,Lotus
+SKU0318,Nova Yogurt 1400g/ml,Dairy,Nova
+SKU0319,Meadow Flour 1400g/ml,Grocery,Meadow
+SKU0320,Aster Coffee 1400g/ml,Beverages,Aster
+SKU0321,Cedar Soap 1400g/ml,Personal care,Cedar
+SKU0322,Lotus Cleaner 1400g/ml,Household,Lotus
+SKU0323,Nova Chips 1400g/ml,Snacks,Nova
+SKU0324,Meadow Cheese 1400g/ml,Dairy,Meadow
+SKU0325,Aster Lentils 1400g/ml,Grocery,Aster
+SKU0326,Cedar Juice 1400g/ml,Beverages,Cedar
+SKU0327,Lotus Toothpaste 1400g/ml,Personal care,Lotus
+SKU0328,Nova Tissues 1400g/ml,Household,Nova
+SKU0329,Meadow Nuts 1400g/ml,Snacks,Meadow
+SKU0330,Aster Butter 1400g/ml,Dairy,Aster
+SKU0331,Cedar Oil 1400g/ml,Grocery,Cedar
+SKU0332,Lotus Water 1400g/ml,Beverages,Lotus
+SKU0333,Nova Lotion 1400g/ml,Personal care,Nova
+SKU0334,Meadow Dishwash 1400g/ml,Household,Meadow
+SKU0335,Aster Crackers 1400g/ml,Snacks,Aster
+SKU0336,Cedar Milk 1500g/ml,Dairy,Cedar
+SKU0337,Lotus Rice 1500g/ml,Grocery,Lotus
+SKU0338,Nova Tea 1500g/ml,Beverages,Nova
+SKU0339,Meadow Shampoo 1500g/ml,Personal care,Meadow
+SKU0340,Aster Detergent 1500g/ml,Household,Aster
+SKU0341,Cedar Biscuits 1500g/ml,Snacks,Cedar
+SKU0342,Lotus Yogurt 1500g/ml,Dairy,Lotus
+SKU0343,Nova Flour 1500g/ml,Grocery,Nova
+SKU0344,Meadow Coffee 1500g/ml,Beverages,Meadow
+SKU0345,Aster Soap 1500g/ml,Personal care,Aster
+SKU0346,Cedar Cleaner 1500g/ml,Household,Cedar
+SKU0347,Lotus Chips 1500g/ml,Snacks,Lotus
+SKU0348,Nova Cheese 1500g/ml,Dairy,Nova
+SKU0349,Meadow Lentils 1500g/ml,Grocery,Meadow
+SKU0350,Aster Juice 1500g/ml,Beverages,Aster
+SKU0351,Cedar Toothpaste 1500g/ml,Personal care,Cedar
+SKU0352,Lotus Tissues 1500g/ml,Household,Lotus
+SKU0353,Nova Nuts 1500g/ml,Snacks,Nova
+SKU0354,Meadow Butter 1500g/ml,Dairy,Meadow
+SKU0355,Aster Oil 1500g/ml,Grocery,Aster
+SKU0356,Cedar Water 1500g/ml,Beverages,Cedar
+SKU0357,Lotus Lotion 1500g/ml,Personal care,Lotus
+SKU0358,Nova Dishwash 1500g/ml,Household,Nova
+SKU0359,Meadow Crackers 1500g/ml,Snacks,Meadow
+SKU0360,Aster Milk 1600g/ml,Dairy,Aster
+SKU0361,Cedar Rice 1600g/ml,Grocery,Cedar
+SKU0362,Lotus Tea 1600g/ml,Beverages,Lotus
+SKU0363,Nova Shampoo 1600g/ml,Personal care,Nova
+SKU0364,Meadow Detergent 1600g/ml,Household,Meadow
+SKU0365,Aster Biscuits 1600g/ml,Snacks,Aster
+SKU0366,Cedar Yogurt 1600g/ml,Dairy,Cedar
+SKU0367,Lotus Flour 1600g/ml,Grocery,Lotus
+SKU0368,Nova Coffee 1600g/ml,Beverages,Nova
+SKU0369,Meadow Soap 1600g/ml,Personal care,Meadow
+SKU0370,Aster Cleaner 1600g/ml,Household,Aster
+SKU0371,Cedar Chips 1600g/ml,Snacks,Cedar
+SKU0372,Lotus Cheese 1600g/ml,Dairy,Lotus
+SKU0373,Nova Lentils 1600g/ml,Grocery,Nova
+SKU0374,Meadow Juice 1600g/ml,Beverages,Meadow
+SKU0375,Aster Toothpaste 1600g/ml,Personal care,Aster
+SKU0376,Cedar Tissues 1600g/ml,Household,Cedar
+SKU0377,Lotus Nuts 1600g/ml,Snacks,Lotus
+SKU0378,Nova Butter 1600g/ml,Dairy,Nova
+SKU0379,Meadow Oil 1600g/ml,Grocery,Meadow
+SKU0380,Aster Water 1600g/ml,Beverages,Aster
+SKU0381,Cedar Lotion 1600g/ml,Personal care,Cedar
+SKU0382,Lotus Dishwash 1600g/ml,Household,Lotus
+SKU0383,Nova Crackers 1600g/ml,Snacks,Nova
+SKU0384,Meadow Milk 1700g/ml,Dairy,Meadow
+SKU0385,Aster Rice 1700g/ml,Grocery,Aster
+SKU0386,Cedar Tea 1700g/ml,Beverages,Cedar
+SKU0387,Lotus Shampoo 1700g/ml,Personal care,Lotus
+SKU0388,Nova Detergent 1700g/ml,Household,Nova
+SKU0389,Meadow Biscuits 1700g/ml,Snacks,Meadow
+SKU0390,Aster Yogurt 1700g/ml,Dairy,Aster
+SKU0391,Cedar Flour 1700g/ml,Grocery,Cedar
+SKU0392,Lotus Coffee 1700g/ml,Beverages,Lotus
+SKU0393,Nova Soap 1700g/ml,Personal care,Nova
+SKU0394,Meadow Cleaner 1700g/ml,Household,Meadow
+SKU0395,Aster Chips 1700g/ml,Snacks,Aster
+SKU0396,Cedar Cheese 1700g/ml,Dairy,Cedar
+SKU0397,Lotus Lentils 1700g/ml,Grocery,Lotus
+SKU0398,Nova Juice 1700g/ml,Beverages,Nova
+SKU0399,Meadow Toothpaste 1700g/ml,Personal care,Meadow
+SKU0400,Aster Tissues 1700g/ml,Household,Aster
+SKU0401,Cedar Nuts 1700g/ml,Snacks,Cedar
+SKU0402,Lotus Butter 1700g/ml,Dairy,Lotus
+SKU0403,Nova Oil 1700g/ml,Grocery,Nova
+SKU0404,Meadow Water 1700g/ml,Beverages,Meadow
+SKU0405,Aster Lotion 1700g/ml,Personal care,Aster
+SKU0406,Cedar Dishwash 1700g/ml,Household,Cedar
+SKU0407,Lotus Crackers 1700g/ml,Snacks,Lotus
+SKU0408,Nova Milk 1800g/ml,Dairy,Nova
+SKU0409,Meadow Rice 1800g/ml,Grocery,Meadow
+SKU0410,Aster Tea 1800g/ml,Beverages,Aster
+SKU0411,Cedar Shampoo 1800g/ml,Personal care,Cedar
+SKU0412,Lotus Detergent 1800g/ml,Household,Lotus
+SKU0413,Nova Biscuits 1800g/ml,Snacks,Nova
+SKU0414,Meadow Yogurt 1800g/ml,Dairy,Meadow
+SKU0415,Aster Flour 1800g/ml,Grocery,Aster
+SKU0416,Cedar Coffee 1800g/ml,Beverages,Cedar
+SKU0417,Lotus Soap 1800g/ml,Personal care,Lotus
+SKU0418,Nova Cleaner 1800g/ml,Household,Nova
+SKU0419,Meadow Chips 1800g/ml,Snacks,Meadow
+SKU0420,Aster Cheese 1800g/ml,Dairy,Aster
+SKU0421,Cedar Lentils 1800g/ml,Grocery,Cedar
+SKU0422,Lotus Juice 1800g/ml,Beverages,Lotus
+SKU0423,Nova Toothpaste 1800g/ml,Personal care,Nova
+SKU0424,Meadow Tissues 1800g/ml,Household,Meadow
+SKU0425,Aster Nuts 1800g/ml,Snacks,Aster
+SKU0426,Cedar Butter 1800g/ml,Dairy,Cedar
+SKU0427,Lotus Oil 1800g/ml,Grocery,Lotus
+SKU0428,Nova Water 1800g/ml,Beverages,Nova
+SKU0429,Meadow Lotion 1800g/ml,Personal care,Meadow
+SKU0430,Aster Dishwash 1800g/ml,Household,Aster
+SKU0431,Cedar Crackers 1800g/ml,Snacks,Cedar
+SKU0432,Lotus Milk 1900g/ml,Dairy,Lotus
+SKU0433,Nova Rice 1900g/ml,Grocery,Nova
+SKU0434,Meadow Tea 1900g/ml,Beverages,Meadow
+SKU0435,Aster Shampoo 1900g/ml,Personal care,Aster
+SKU0436,Cedar Detergent 1900g/ml,Household,Cedar
+SKU0437,Lotus Biscuits 1900g/ml,Snacks,Lotus
+SKU0438,Nova Yogurt 1900g/ml,Dairy,Nova
+SKU0439,Meadow Flour 1900g/ml,Grocery,Meadow
+SKU0440,Aster Coffee 1900g/ml,Beverages,Aster
+SKU0441,Cedar Soap 1900g/ml,Personal care,Cedar
+SKU0442,Lotus Cleaner 1900g/ml,Household,Lotus
+SKU0443,Nova Chips 1900g/ml,Snacks,Nova
+SKU0444,Meadow Cheese 1900g/ml,Dairy,Meadow
+SKU0445,Aster Lentils 1900g/ml,Grocery,Aster
+SKU0446,Cedar Juice 1900g/ml,Beverages,Cedar
+SKU0447,Lotus Toothpaste 1900g/ml,Personal care,Lotus
+SKU0448,Nova Tissues 1900g/ml,Household,Nova
+SKU0449,Meadow Nuts 1900g/ml,Snacks,Meadow
+SKU0450,Aster Butter 1900g/ml,Dairy,Aster
+SKU0451,Cedar Oil 1900g/ml,Grocery,Cedar
+SKU0452,Lotus Water 1900g/ml,Beverages,Lotus
+SKU0453,Nova Lotion 1900g/ml,Personal care,Nova
+SKU0454,Meadow Dishwash 1900g/ml,Household,Meadow
+SKU0455,Aster Crackers 1900g/ml,Snacks,Aster
+SKU0456,Cedar Milk 2000g/ml,Dairy,Cedar
+SKU0457,Lotus Rice 2000g/ml,Grocery,Lotus
+SKU0458,Nova Tea 2000g/ml,Beverages,Nova
+SKU0459,Meadow Shampoo 2000g/ml,Personal care,Meadow
+SKU0460,Aster Detergent 2000g/ml,Household,Aster
+SKU0461,Cedar Biscuits 2000g/ml,Snacks,Cedar
+SKU0462,Lotus Yogurt 2000g/ml,Dairy,Lotus
+SKU0463,Nova Flour 2000g/ml,Grocery,Nova
+SKU0464,Meadow Coffee 2000g/ml,Beverages,Meadow
+SKU0465,Aster Soap 2000g/ml,Personal care,Aster
+SKU0466,Cedar Cleaner 2000g/ml,Household,Cedar
+SKU0467,Lotus Chips 2000g/ml,Snacks,Lotus
+SKU0468,Nova Cheese 2000g/ml,Dairy,Nova
+SKU0469,Meadow Lentils 2000g/ml,Grocery,Meadow
+SKU0470,Aster Juice 2000g/ml,Beverages,Aster
+SKU0471,Cedar Toothpaste 2000g/ml,Personal care,Cedar
+SKU0472,Lotus Tissues 2000g/ml,Household,Lotus
+SKU0473,Nova Nuts 2000g/ml,Snacks,Nova
+SKU0474,Meadow Butter 2000g/ml,Dairy,Meadow
+SKU0475,Aster Oil 2000g/ml,Grocery,Aster
+SKU0476,Cedar Water 2000g/ml,Beverages,Cedar
+SKU0477,Lotus Lotion 2000g/ml,Personal care,Lotus
+SKU0478,Nova Dishwash 2000g/ml,Household,Nova
+SKU0479,Meadow Crackers 2000g/ml,Snacks,Meadow
+SKU0480,Aster Milk 2100g/ml,Dairy,Aster
+SKU0481,Cedar Rice 2100g/ml,Grocery,Cedar
+SKU0482,Lotus Tea 2100g/ml,Beverages,Lotus
+SKU0483,Nova Shampoo 2100g/ml,Personal care,Nova
+SKU0484,Meadow Detergent 2100g/ml,Household,Meadow
+SKU0485,Aster Biscuits 2100g/ml,Snacks,Aster
+SKU0486,Cedar Yogurt 2100g/ml,Dairy,Cedar
+SKU0487,Lotus Flour 2100g/ml,Grocery,Lotus
+SKU0488,Nova Coffee 2100g/ml,Beverages,Nova
+SKU0489,Meadow Soap 2100g/ml,Personal care,Meadow
+SKU0490,Aster Cleaner 2100g/ml,Household,Aster
+SKU0491,Cedar Chips 2100g/ml,Snacks,Cedar
+SKU0492,Lotus Cheese 2100g/ml,Dairy,Lotus
+SKU0493,Nova Lentils 2100g/ml,Grocery,Nova
+SKU0494,Meadow Juice 2100g/ml,Beverages,Meadow
+SKU0495,Aster Toothpaste 2100g/ml,Personal care,Aster
+SKU0496,Cedar Tissues 2100g/ml,Household,Cedar
+SKU0497,Lotus Nuts 2100g/ml,Snacks,Lotus
+SKU0498,Nova Butter 2100g/ml,Dairy,Nova
+SKU0499,Meadow Oil 2100g/ml,Grocery,Meadow
+SKU0500,Aster Water 2100g/ml,Beverages,Aster
+SKU0501,Cedar Lotion 2100g/ml,Personal care,Cedar
+SKU0502,Lotus Dishwash 2100g/ml,Household,Lotus
+SKU0503,Nova Crackers 2100g/ml,Snacks,Nova
+SKU0504,Meadow Milk 2200g/ml,Dairy,Meadow
+SKU0505,Aster Rice 2200g/ml,Grocery,Aster
+SKU0506,Cedar Tea 2200g/ml,Beverages,Cedar
+SKU0507,Lotus Shampoo 2200g/ml,Personal care,Lotus
+SKU0508,Nova Detergent 2200g/ml,Household,Nova
+SKU0509,Meadow Biscuits 2200g/ml,Snacks,Meadow
+SKU0510,Aster Yogurt 2200g/ml,Dairy,Aster
+SKU0511,Cedar Flour 2200g/ml,Grocery,Cedar
+SKU0512,Lotus Coffee 2200g/ml,Beverages,Lotus
+SKU0513,Nova Soap 2200g/ml,Personal care,Nova
+SKU0514,Meadow Cleaner 2200g/ml,Household,Meadow
+SKU0515,Aster Chips 2200g/ml,Snacks,Aster
+SKU0516,Cedar Cheese 2200g/ml,Dairy,Cedar
+SKU0517,Lotus Lentils 2200g/ml,Grocery,Lotus
+SKU0518,Nova Juice 2200g/ml,Beverages,Nova
+SKU0519,Meadow Toothpaste 2200g/ml,Personal care,Meadow

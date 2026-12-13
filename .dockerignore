@@ -1,0 +1,6 @@
+.venv
+.git
+__pycache__
+data/history.csv
+data/*.db
+models/*.ckpt
