@@ -40,25 +40,33 @@ It is designed to demonstrate intelligent supply chain management workflows with
 Add screenshots of your running application to `docs/images/` and uncomment the corresponding image references.
 
 ### 3.1 Overview dashboard
-<!-- ![Overview](docs/images/dashboard.png) -->
+<img width="955" height="331" alt="image" src="https://github.com/user-attachments/assets/b4e663d5-311c-4767-8cee-28db01b570f2" />
+
 
 ### 3.2 Demand forecasting
-<!-- ![Forecasting](docs/images/forecast.png) -->
+<img width="953" height="410" alt="image" src="https://github.com/user-attachments/assets/79aa6cb6-1e10-4685-a893-d8438235ec6c" />
+
 
 ### 3.3 Inventory intelligence
-<!-- ![Inventory](docs/images/inventory.png) -->
+<img width="937" height="299" alt="image" src="https://github.com/user-attachments/assets/d3dc44b3-2ab8-4e04-8d80-25622a92f7e0" />
+
 
 ### 3.4 SHAP explanation
-<!-- ![SHAP](docs/images/shap.png) -->
+<img width="954" height="406" alt="image" src="https://github.com/user-attachments/assets/16172416-8549-4bdc-9bc5-f3e354291c9c" />
+
 
 ### 3.5 TFT interpretation
-<!-- ![TFT](docs/images/tft.png) -->
+<img width="847" height="413" alt="image" src="https://github.com/user-attachments/assets/6ee3657c-7247-4e6d-8f9a-e86fd88d8a18" />
+<img width="840" height="415" alt="image" src="https://github.com/user-attachments/assets/dcb4cda6-b251-4799-a702-320754fee3b2" />
+
 
 ### 3.6 Model performance
-<!-- ![Performance](docs/images/performance.png) -->
+<img width="841" height="415" alt="image" src="https://github.com/user-attachments/assets/5c743082-fb00-4b61-b8bb-224d441a3174" />
+
 
 ### 3.7 Forecast history
-<!-- ![History](docs/images/history.png) -->
+<img width="846" height="413" alt="image" src="https://github.com/user-attachments/assets/8e2c7cf0-2a11-4c9c-9e1f-33f51cc4e729" />
+
 
 ## 04 · Technology stack
 
